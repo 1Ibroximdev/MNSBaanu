@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    max-width: 1440px;
+    padding: 0 20px;
+    margin: auto;
+}
+body{
+    background-color: aliceblue;
+    font-family: sans-serif;
+}
+.wrapper{
+    margin-top: 15px;
+}
+
+.section{
+    display: flex;
+    align-items: center;
+    
+}
+
+.section-text{
+    display: flex;
+    gap: 60px;
+    margin-left: 150px;    
+    color: #2A3342;
+    background-color:#ECEDF1;
+    padding: 20px;
+    border-radius: 35px;
+    font-weight: 600;
+}
+
+.section-button{
+    margin-left: 90px;
+}
+
+.btn{
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 60px;
+    font-weight: 700;
+    background-color: black;
+    color: white;
+    width: 140px;
+    height: 50px;
+    margin-left: 15px;
+}
+
+.section-logo{
+    font-size: 25px;
+
+}
+
+.section-button{
+     display: flex;
+     align-items: center;
+}
+.section-button-img img{
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+    border-radius: 100px;
+}
+.section-line{
+    width: 1520px;
+    height: 1px;
+    background-color: rgba(0, 0, 0, 0.096);
+    margin-top: 50px;
+}
+
+.center{
+    width: 1520px;
+    height: auto;
+    background-color: #F1F4F9;
+}
+
+.center{
+    display: flex;
+}
+
+.center-box{
+    width: 90px;
+    height: 6px;
+    border-radius: 15px;
+    background-color: #0A4763;
+    margin-top: 20px;
+}
+
+.center-text h4{
+    margin-top: 60px;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.center-text h1{
+    font-size: 60px;
+    margin-top: 10px;
+}
+
+.center-text{
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+.center-text h3{
+    margin-top: 70px;
+    color: rgba(0, 0, 0, 0.241);
+    letter-spacing: 4px;
+}
+
+
+.center-button{
+    display: flex;
+    gap: 30px;
+}
+.one{
+    width: 250px;
+    height: 50px;
+    border-radius: 16px;
+    background-color: white;   
+}
+
+.two{
+    width: 180px;
+    height: 50px;
+    border-radius: 16px;
+    background-color: white;   
+}
+.three{
+    width: 190px;
+    height: 50px;
+    border-radius: 16px;
+    background-color: white;  
+    border: none; 
+}
+.foor{
+    width: 180px;
+    height: 50px;
+    font-size: 15px;
+    border-radius: 16px;
+    background-color: white;   
+    border: none;
+}
+
+.center-button{
+    margin-top: 40px;
+}
